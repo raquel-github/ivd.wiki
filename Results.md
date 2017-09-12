@@ -4,6 +4,7 @@ Results based on GuessWhat! tf-code and their Dataset pre-processing.
 Oracle Classification Error (Lower Better !!!)  (12/09/17)
 
 | Model       | #Epoch | Question      | Question + Category + Spatial  |
+| :---:       | :---:  | :---:         | :---:                          |   
 | ------------|------- | ------------- | -----------------------------  |                          
 | Train Error | 1 | 0.4397 | 0.3160  |
 | Val Error   | 1  | 0.4267 | 0.2685  |
@@ -18,6 +19,7 @@ Oracle Classification Error (Lower Better !!!)  (12/09/17)
 Oracle Classification Loss (hmm Lower Better !!! ) (12/09/17)
 
 | Model       | #Epoch | Question      | Question + Category + Spatial  |
+| :---:       | :---:  | :---:         | :---:                          |
 | ------------|------- | ------------- | -----------------------------  |                          
 | Train Loss | 1 | 0.2485 | 0.3160  |
 | Val Loss   | 1  | 0.2442 | 0.1698  |
