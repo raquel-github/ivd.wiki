@@ -13,7 +13,7 @@ Oracle Classification Error (Lower Better !!!)  (12/09/17)
 | Val Error | 10| 0.4254 | 0.2125  |
 | Train Error |20 | 0.3850 | 0.1580  |
 | Val Error |20 | 0.4232 | 0.2123  |
-| Test Error |20 | 0.2458 | 0.2132  |
+| Test Error |20 | 0.4185 | 0.2132  |
 
 Oracle Classification Loss (hmm Lower Better !!! ) (12/09/17)
 
@@ -27,4 +27,4 @@ Oracle Classification Loss (hmm Lower Better !!! ) (12/09/17)
 | Val Loss |10 | 0.2445 | 0.1551  |
 | Train Loss |20 | 0.2276 | 0.1193  |
 | Val Loss |20 | 0.2543 | 0.1661  |
-| Test Loss |20 | 0.4185 | 0.1568  |
+| Test Loss |20 | 0.2458 | 0.1568  |
