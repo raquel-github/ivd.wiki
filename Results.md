@@ -40,8 +40,8 @@ Oracle Classification Accuracy (Higher Better !!!)  (13/09/17)
 | Val    | 1  | 75.87  |
 | Train  |2 | 77.05430  |
 | Val  |2 | 77.41  |
-| Train |5 | 81.07  |
-| Val |5 | 78.423  |
+**| Train |5 | 81.07  |**
+**| Val |5 | 78.423  |**
 
 Oracle Classification Loss (13/09/17)
 
@@ -51,5 +51,9 @@ Oracle Classification Loss (13/09/17)
 | Val    | 1  | 0.500  |
 | Train  |2 | 0.486  |
 | Val  |2 | 0.48017  |
-| Train |5 | 0.42215  |
-| Val |5 | 0.48087  |
+**| Train |5 | 0.42215  |**
+**| Val |5 | 0.48087  |**
+
+Same results were found with dropout=0.3 and logs can be found here.
+1. Without dropout: [https://github.com/raquel-github/ivd/blob/master/Oracle%20Logs/LSTM%2BSpatial%2BCateg.txt](https://github.com/raquel-github/ivd/blob/master/Oracle%20Logs/LSTM%2BSpatial%2BCateg.txt)
+2. With dropout: [https://github.com/raquel-github/ivd/blob/master/Oracle%20Logs/LSTM(dropout)%2BSpatial%2BCateg.txt](https://github.com/raquel-github/ivd/blob/master/Oracle%20Logs/LSTM(dropout)%2BSpatial%2BCateg.txt)
