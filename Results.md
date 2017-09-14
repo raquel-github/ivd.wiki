@@ -32,6 +32,7 @@ Oracle Classification Loss (hmm Lower Better !!! ) (12/09/17)
 
 Results from our pytorch implementation
 
+Learning Rate, lr =0.001
 Oracle Classification Accuracy (Higher Better !!!)  (13/09/17) 
 
 | Model       | #Epoch | Question + Category + Spatial  |   
