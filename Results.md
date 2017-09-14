@@ -28,3 +28,28 @@ Oracle Classification Loss (hmm Lower Better !!! ) (12/09/17)
 | Train Loss |20 | 0.2276 | 0.1193  |
 | Val Loss |20 | 0.2543 | 0.1661  |
 | Test Loss |20 | 0.2458 | 0.1568  |
+
+
+Results from our pytorch implementation
+
+Oracle Classification Accuracy (Higher Better !!!)  (13/09/17) 
+
+| Model       | #Epoch | Question + Category + Spatial  |   
+|:-----------:|:------:|  :---------------------------:  |                          
+| Train  | 1 |71.34  |
+| Val    | 1  | 75.87  |
+| Train  |2 | 77.05430  |
+| Val  |2 | 77.41  |
+| Train |5 | 81.07  |
+| Val |5 | 78.423  |
+
+Oracle Classification Loss (13/09/17)
+
+| Model       | #Epoch | Question + Category + Spatial  |   
+|:-----------:|:------:|  :---------------------------:  |                          
+| Train  | 1 |0.55870  |
+| Val    | 1  | 0.500  |
+| Train  |2 | 0.486  |
+| Val  |2 | 0.48017  |
+| Train |5 | 0.42215  |
+| Val |5 | 0.48087  |
