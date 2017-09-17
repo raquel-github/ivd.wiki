@@ -58,3 +58,27 @@ Oracle Classification Loss (13/09/17)
 Same results were found with dropout=0.3 and logs can be found here.
 1. Without dropout: [https://github.com/raquel-github/ivd/blob/master/Oracle%20Logs/LSTM%2BSpatial%2BCateg.txt](https://github.com/raquel-github/ivd/blob/master/Oracle%20Logs/LSTM%2BSpatial%2BCateg.txt)
 2. With dropout: [https://github.com/raquel-github/ivd/blob/master/Oracle%20Logs/LSTM(dropout)%2BSpatial%2BCateg.txt](https://github.com/raquel-github/ivd/blob/master/Oracle%20Logs/LSTM(dropout)%2BSpatial%2BCateg.txt)
+
+Learning Rate, lr =0.001
+LSTM dropout = 0.5
+Oracle Classification Accuracy (Higher Better !!!)  (17/09/17) 
+
+| Model       | #Epoch | Question + Category + Spatial  |   
+|:-----------:|:------:|  :---------------------------:  |                          
+| Train  | 1 |71.578  |
+| Val    | 1  | 76.110  |
+| Train  |4 | 80.080  |
+| Val  |4 | 78.400  |
+| Train |5 | **81.146**  |
+| Val |5 | **78.536**  |
+
+Oracle Classification Loss (17/09/17)
+
+| Model       | #Epoch | Question + Category + Spatial  |   
+|:-----------:|:------:|  :---------------------------:  |                          
+| Train  | 1 |0.55594  |
+| Val    | 1  | 0.50066  |
+| Train  |2 | 0.44072  |
+| Val  |2 | 0.47507  |
+| Train |5 | **0.42192**  |
+| Val |5 | **0.47871**  |
