@@ -59,8 +59,11 @@ Same results were found with dropout=0.3 and logs can be found here.
 1. Without dropout: [https://github.com/raquel-github/ivd/blob/master/Oracle%20Logs/LSTM%2BSpatial%2BCateg.txt](https://github.com/raquel-github/ivd/blob/master/Oracle%20Logs/LSTM%2BSpatial%2BCateg.txt)
 2. With dropout: [https://github.com/raquel-github/ivd/blob/master/Oracle%20Logs/LSTM(dropout)%2BSpatial%2BCateg.txt](https://github.com/raquel-github/ivd/blob/master/Oracle%20Logs/LSTM(dropout)%2BSpatial%2BCateg.txt)
 
+
 Learning Rate, lr =0.001
+
 LSTM dropout = 0.5
+
 Oracle Classification Accuracy (Higher Better !!!)  (17/09/17) 
 
 | Model       | #Epoch | Question + Category + Spatial  |   
